@@ -1,0 +1,1 @@
+image_id,dataset,experiment_id,plant_id,batch_id,replicate_id,capture_timestamp,sensor_id,sensor_timestamp,gap_seconds,clock_uncertainty_seconds,deficiency,label_source,link_evidence,clock_evidence,pH,EC_mS_cm,TDS_mg_L,water_temperature_C

@@ -1,0 +1,4 @@
+dataset,experiment_id,source_file,source_sheet,source_row,solution_id,pH,EC_raw,TDS_raw,nitrogen_treatment_mmol_L,EC_source_unit,EC_mS_cm,TDS_source_unit,TDS_mg_L,missing_measurement,range_flag,NO3_reported_mg_L,TDS_below_NO3_review,scope,measurement_timestamp,water_temperature_C,alignment_eligible
+IoT4Lettuce,IOT4LETTUCE_2024_PORTO,nutri_solutions.xlsx,NS,4,A,7.0,1.43,60,6,dS/m,1.43,mg/L,60,False,False,316,True,static_solution_lab_measurement,,,False
+IoT4Lettuce,IOT4LETTUCE_2024_PORTO,nutri_solutions.xlsx,NS,3,B,7.0,1.9,60,13,dS/m,1.9,mg/L,60,False,False,530,True,static_solution_lab_measurement,,,False
+IoT4Lettuce,IOT4LETTUCE_2024_PORTO,nutri_solutions.xlsx,NS,2,C,6.9,2.38,60,17,dS/m,2.38,mg/L,60,False,False,546,True,static_solution_lab_measurement,,,False

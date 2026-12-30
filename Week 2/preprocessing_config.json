@@ -10,5 +10,14 @@
   "jpeg_quality": 95,
   "min_saturation": 0.22,
   "min_value": 0.12,
-  "grid_examples_per_class": 4
+  "grid_examples_per_class": 4,
+  "appearance_quality_gate": {
+    "min_edge_correlation": 0.95,
+    "min_region_edge_correlation": 0.9,
+    "min_hue_agreement": 0.9,
+    "max_mean_chroma_shift": 3.0,
+    "min_candidate_iou": 0.75,
+    "min_candidate_pixels": 50,
+    "policy": "Analyst-defined conservative appearance screen, not agronomically validated. Deficient source labels require a sufficiently visible candidate discoloration proxy; variants also require preparation to pass. Hold unlabeled or unavailable evidence; do not train on held rows without review. Preserve archive for audit."
+  }
 }
