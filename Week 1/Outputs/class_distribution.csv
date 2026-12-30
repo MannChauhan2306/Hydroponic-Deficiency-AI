@@ -1,0 +1,7 @@
+dataset,species,deficiency,images
+HydroGrowNet,Batavia lettuce,,2731
+Lettuce NPK,lettuce,fully_nourished,12
+Lettuce NPK,lettuce,nitrogen,58
+Lettuce NPK,lettuce,phosphorus,66
+Lettuce NPK,lettuce,potassium,72
+Pepper Nutrient Deficiency,pepper,nitrogen,5

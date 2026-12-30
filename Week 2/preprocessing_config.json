@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "lettuce_per_class": 12,
+  "grid_examples_per_class": 4,
+  "gamma": 0.9,
+  "clahe_clip_limit": 2.0,
+  "clahe_grid": [8, 8],
+  "comparison_size": 224,
+  "image_size": 320,
+  "horizontal_flip": true,
+  "rotation_degrees": 8
+}
