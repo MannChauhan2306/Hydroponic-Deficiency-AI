@@ -1,0 +1,11 @@
+stream,parameter,target_unit,unit_status,expected_values,numeric_values,missing_values,hard_range_flags,review_range_flags,column_review_flags,confirmed_usable_values,non_numeric_values
+hourly_ambient,CO2,ppm,cross_experiment_documented,749,718,31,0,0,0,0,0
+hourly_ambient,RH,%,confirmed,749,718,31,0,0,0,718,0
+hourly_ambient,air_temperature,C,cross_experiment_documented,749,718,31,0,0,0,0,0
+portable_ambient,RH,%,confirmed,58,45,13,0,0,21,10,0
+portable_ambient,air_temperature,C,inferred_not_confirmed,58,45,13,0,14,21,0,0
+portable_ambient,illuminance,lux,confirmed,58,45,13,0,0,0,19,0
+portable_water,EC,mS/cm,inferred_not_confirmed,348,323,25,0,1,0,0,0
+portable_water,TDS,mg/L,inferred_not_confirmed,348,323,25,0,1,0,0,0
+portable_water,pH,dimensionless,confirmed,348,323,25,0,0,0,167,0
+portable_water,water_temperature,C,inferred_not_confirmed,348,323,25,0,0,0,0,0

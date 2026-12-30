@@ -1,6 +1,6 @@
 # Hydroponic-Deficiency-AI
 
-Mannkumar Hiteshbhai Chauhan — Week 01 and Week 02 mentor-review revision.
+Mannkumar Hiteshbhai Chauhan — Weeks 01–03 mentor-review revision and additional source verification.
 
 ## Run in Google Colab
 
@@ -22,7 +22,7 @@ Treatment labels come from source folders or annotations, not inferred from RGB 
 
 - **10,671 Batavia image segments on six dates**, 18, 20, 21, 22, 23 and 30 April 2024. The earlier 18 April inventory contains filename timestamps; the five new inventories also record source path and SHA-256. The repository retains compact inventories and the original 24 Batavia preprocessing samples rather than all raw images.
 - **208 Lettuce NPK entries** (12 fully nourished, 58 nitrogen, 66 phosphorus, 72 potassium) and **75 annotated pepper photos** (15 nitrogen; 10 each phosphorus, potassium, magnesium, iron, zinc and healthy). The combined image inventory contains 10,954 rows, including 283 source-labeled entries.
-- **323 actual portable water-quality records** contain all four measurements (pH, EC, TDS, water temperature). Numeric values are retained as written; no unit conversion or imputation. There are 167 records from 16–30 April with explicitly usable dates; 156 out-of-scope/ambiguous records remain in the sensor inventory and date audit but are excluded from timestamp matching. The date-audit file preserves raw cells and potential day/month swaps without treating the swaps as confirmed.
+- **323 actual portable water-quality records** contain all four populated fields (pH, EC, TDS, water temperature). Source workbook formulas establish that all 323 TDS cells equal EC/2; they are not independent measurements. Numeric values are retained as written; no unit conversion or imputation. There are 167 records from 16–30 April with explicitly usable dates; 156 out-of-scope/ambiguous records remain in the sensor inventory and date audit but are excluded from timestamp matching. The date-audit file preserves raw cells and potential day/month swaps without treating the swaps as confirmed.
 - **72 registered plant IDs**, from the Experiment 2 harvest worksheet: 2 treatments (T1/T2), each with 3 replicates and 12 plants per replicate. Plant IDs are namespaced to experiment, treatment and replicate; image filenames encode camera and segment, not plant identity.
 - 1/3/5/10-minute sensitivity: 31/102/179/385 candidate image segments. At five minutes, 179 images with a unique nearest nominal experiment slot yield 1,074 replicate-level candidates, six per image. Median absolute gap = 164 seconds. Five minutes is a provisional screening compromise (more coverage than three minutes, less temporal ambiguity than ten). The sampling slots are nominal 10:00/14:00; source documentation does not establish that five minutes is a validated synchronization tolerance.
 - **179 experiment-level timestamp associations; zero verified plant-level image–sensor matches.** Each candidate slot lists its replicate records and group mean measurements only; group means are not plant readings. Actual replicated measurements are retained separately in the candidate CSV. Do not use these associations as verified labeled multimodal training pairs.
@@ -50,6 +50,16 @@ The audit covers 302 distinct source images (278 labeled) and 461 regions, with 
 The source images do not contain pixel-level nutrient symptom masks. Global and candidate discoloration region metrics quantify texture, chroma and hue pattern preservation; these proxies and visual comparisons are not expert validation of every symptom. The class-wise and source-image weighted summaries make exceptions visible. 
 
 `Week 2/Outputs/` contains the sample manifest, sample summary, per-region metrics, class and labeled preservation summaries, comparison grids, and `prepared_images.zip` (prepared, flip and rotate variants). The notebook defines `annotated_pepper_leaf()`, checks source labels and checksums, scales original VOC boxes to actual photo dimensions, and validates all output variants.
+
+## Additional source verification (Weeks 01–03)
+
+- The final published Batavia article ([DOI](https://doi.org/10.1016/j.engappai.2025.111214), sections 2.1.2–2.4 and 4.1) documents the shared hourly ambient system, nearest-time/date merging, and high/low pH, EC and temperature classes. It does not establish individual plant mapping or nutrient deficiency diagnoses for the Batavia segments.
+- The original Experiment 1 workbook documents Celsius and ppm for the same hourly measurement stream. Week 3 distinguishes these cross-experiment documented units from direct Experiment 2 verification. Do not transfer the units to portable readings.
+- The additional Week 2 quality gate passes 1,017 saved variants and holds 366, including all unlabeled variants, under analyst-defined appearance criteria. The source images and generated archive are unchanged. See `Week 2/Outputs/augmentation_quality_audit.csv`. Expert biological symptom verification is not claimed.
+- The Week 3 notebook cleans sensor readings and tests possible afternoon column reversal and date ambiguities, without silently correcting them. 1,680 shared ambient timestamp candidates are separate from verified individual plant/water-quality matches (zero).
+- The separate IoT4Lettuce experiment has 129 unique same-plant/date canopy and irrigation associations, not verified five-minute water-quality matches. No records are pooled across experiments.
+
+Run `Week 3/Week_03_Sensor_Cleaning.ipynb` after Week 1 to regenerate the Week 3 outputs. See [Week 3 instructions](Week%203/README.md) for required inputs and limitations.
 
 ## GitHub submission
 

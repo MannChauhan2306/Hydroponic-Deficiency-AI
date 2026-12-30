@@ -1,0 +1,71 @@
+stream,slot_id,timestamp,raw_source_date,scheduled_time,date_status,replicate_id,source_sheet,source_row,missing_parameters,non_numeric_parameters,expected_parameters,observed_numeric_parameters,gap_type
+portable_water,EXP2:4:30,2024-04-16 14:00:00,16/4/2024,14:00:00,in_scope,EXP2/T1/R1,Water quality parametersPortabl,4.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:4:34,2024-04-16 14:00:00,16/4/2024,14:00:00,in_scope,EXP2/T1/R2,Water quality parametersPortabl,4.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:4:38,2024-04-16 14:00:00,16/4/2024,14:00:00,in_scope,EXP2/T1/R3,Water quality parametersPortabl,4.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:4:42,2024-04-16 14:00:00,16/4/2024,14:00:00,in_scope,EXP2/T2/R1,Water quality parametersPortabl,4.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:4:46,2024-04-16 14:00:00,16/4/2024,14:00:00,in_scope,EXP2/T2/R2,Water quality parametersPortabl,4.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:4:50,2024-04-16 14:00:00,16/4/2024,14:00:00,in_scope,EXP2/T2/R3,Water quality parametersPortabl,4.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_ambient,EXP2:ambient:4:30,2024-04-16 14:00:00,16/4/2024,14:00:00,in_scope,,Water quality parametersPortabl,4.0,illuminance;RH;air_temperature,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:5:2,2024-04-17 10:00:00,17/4/2024,10:00:00,in_scope,,Water quality parametersPortabl,5.0,illuminance;air_temperature;RH,,3.0,0,all_missing
+portable_water,EXP2:5:30,2024-04-17 14:00:00,17/4/2024,14:00:00,in_scope,EXP2/T1/R1,Water quality parametersPortabl,5.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:5:34,2024-04-17 14:00:00,17/4/2024,14:00:00,in_scope,EXP2/T1/R2,Water quality parametersPortabl,5.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:5:38,2024-04-17 14:00:00,17/4/2024,14:00:00,in_scope,EXP2/T1/R3,Water quality parametersPortabl,5.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:5:42,2024-04-17 14:00:00,17/4/2024,14:00:00,in_scope,EXP2/T2/R1,Water quality parametersPortabl,5.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:5:46,2024-04-17 14:00:00,17/4/2024,14:00:00,in_scope,EXP2/T2/R2,Water quality parametersPortabl,5.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:5:50,2024-04-17 14:00:00,17/4/2024,14:00:00,in_scope,EXP2/T2/R3,Water quality parametersPortabl,5.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_ambient,EXP2:ambient:5:30,2024-04-17 14:00:00,17/4/2024,14:00:00,in_scope,,Water quality parametersPortabl,5.0,illuminance;RH;air_temperature,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:6:2,2024-04-18 10:00:00,18/4/2024,10:00:00,in_scope,,Water quality parametersPortabl,6.0,illuminance;air_temperature;RH,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:6:30,2024-04-18 14:00:00,18/4/2024,14:00:00,in_scope,,Water quality parametersPortabl,6.0,illuminance;RH;air_temperature,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:7:2,2024-04-19 10:00:00,19/4/2024,10:00:00,in_scope,,Water quality parametersPortabl,7.0,illuminance;air_temperature;RH,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:7:30,2024-04-19 14:00:00,19/4/2024,14:00:00,in_scope,,Water quality parametersPortabl,7.0,illuminance;RH;air_temperature,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:8:2,2024-04-20 10:00:00,20/4/2024,10:00:00,in_scope,,Water quality parametersPortabl,8.0,illuminance;air_temperature;RH,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:8:30,2024-04-20 14:00:00,20/4/2024,14:00:00,in_scope,,Water quality parametersPortabl,8.0,illuminance;RH;air_temperature,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:9:2,2024-04-21 10:00:00,21/4/2024,10:00:00,in_scope,,Water quality parametersPortabl,9.0,illuminance;air_temperature;RH,,3.0,0,all_missing
+portable_ambient,EXP2:ambient:9:30,2024-04-21 14:00:00,21/4/2024,14:00:00,in_scope,,Water quality parametersPortabl,9.0,illuminance;RH;air_temperature,,3.0,0,all_missing
+portable_water,EXP2:16:38,2024-04-28 14:00:00,28/4/2024,14:00:00,in_scope,EXP2/T1/R3,Water quality parametersPortabl,16.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:19:30,,2024-01-05 00:00:00,14:00:00,date_requires_source_confirmation,EXP2/T1/R1,Water quality parametersPortabl,19.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:19:34,,2024-01-05 00:00:00,14:00:00,date_requires_source_confirmation,EXP2/T1/R2,Water quality parametersPortabl,19.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:19:38,,2024-01-05 00:00:00,14:00:00,date_requires_source_confirmation,EXP2/T1/R3,Water quality parametersPortabl,19.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:19:42,,2024-01-05 00:00:00,14:00:00,date_requires_source_confirmation,EXP2/T2/R1,Water quality parametersPortabl,19.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:19:46,,2024-01-05 00:00:00,14:00:00,date_requires_source_confirmation,EXP2/T2/R2,Water quality parametersPortabl,19.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:19:50,,2024-01-05 00:00:00,14:00:00,date_requires_source_confirmation,EXP2/T2/R3,Water quality parametersPortabl,19.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_ambient,EXP2:ambient:19:30,,2024-01-05 00:00:00,14:00:00,date_requires_source_confirmation,,Water quality parametersPortabl,19.0,illuminance;RH;air_temperature,,3.0,0,all_missing
+portable_water,EXP2:31:30,,13/4/2024,14:00:00,date_requires_source_confirmation,EXP2/T1/R1,Water quality parametersPortabl,31.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:31:34,,13/4/2024,14:00:00,date_requires_source_confirmation,EXP2/T1/R2,Water quality parametersPortabl,31.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:31:38,,13/4/2024,14:00:00,date_requires_source_confirmation,EXP2/T1/R3,Water quality parametersPortabl,31.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:31:42,,13/4/2024,14:00:00,date_requires_source_confirmation,EXP2/T2/R1,Water quality parametersPortabl,31.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:31:46,,13/4/2024,14:00:00,date_requires_source_confirmation,EXP2/T2/R2,Water quality parametersPortabl,31.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_water,EXP2:31:50,,13/4/2024,14:00:00,date_requires_source_confirmation,EXP2/T2/R3,Water quality parametersPortabl,31.0,pH;EC;TDS;water_temperature,,4.0,0,all_missing
+portable_ambient,EXP2:ambient:31:30,,13/4/2024,14:00:00,date_requires_source_confirmation,,Water quality parametersPortabl,31.0,illuminance;RH;air_temperature,,3.0,0,all_missing
+hourly_ambient,EXP2:hourly_missing:2024-04-26T00:00:00,2024-04-26 00:00:00,,00:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-01T15:00:00,2024-05-01 15:00:00,,15:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-05T11:00:00,2024-05-05 11:00:00,,11:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-05T12:00:00,2024-05-05 12:00:00,,12:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T12:00:00,2024-05-15 12:00:00,,12:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T13:00:00,2024-05-15 13:00:00,,13:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T14:00:00,2024-05-15 14:00:00,,14:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T15:00:00,2024-05-15 15:00:00,,15:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T16:00:00,2024-05-15 16:00:00,,16:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T17:00:00,2024-05-15 17:00:00,,17:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T18:00:00,2024-05-15 18:00:00,,18:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T19:00:00,2024-05-15 19:00:00,,19:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T20:00:00,2024-05-15 20:00:00,,20:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T21:00:00,2024-05-15 21:00:00,,21:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T22:00:00,2024-05-15 22:00:00,,22:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-15T23:00:00,2024-05-15 23:00:00,,23:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T00:00:00,2024-05-16 00:00:00,,00:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T01:00:00,2024-05-16 01:00:00,,01:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T02:00:00,2024-05-16 02:00:00,,02:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T03:00:00,2024-05-16 03:00:00,,03:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T04:00:00,2024-05-16 04:00:00,,04:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T05:00:00,2024-05-16 05:00:00,,05:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T06:00:00,2024-05-16 06:00:00,,06:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T07:00:00,2024-05-16 07:00:00,,07:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T08:00:00,2024-05-16 08:00:00,,08:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T09:00:00,2024-05-16 09:00:00,,09:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T10:00:00,2024-05-16 10:00:00,,10:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T11:00:00,2024-05-16 11:00:00,,11:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T12:00:00,2024-05-16 12:00:00,,12:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T13:00:00,2024-05-16 13:00:00,,13:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+hourly_ambient,EXP2:hourly_missing:2024-05-16T14:00:00,2024-05-16 14:00:00,,14:00:00,expected_hour_missing,,Water quality measurments Senso,,RH;air_temperature;CO2,,3.0,0,missing_hour
+automated_water,,,,,,,Water quality measurments Senso,,pH;EC;TDS;water_temperature,,,0,no_measurements_in_source
