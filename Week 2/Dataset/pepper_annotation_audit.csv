@@ -1,0 +1,8 @@
+class_code,deficiency,annotations_with_treatment,annotations_with_valid_leaf,valid_leaf_boxes,selected_photos,selected_boxes
+n,nitrogen,920,616,2798,15,51
+p,phosphorus,966,591,3533,10,24
+k,potassium,984,599,3444,10,56
+mg,magnesium,857,536,3264,10,27
+fe,iron,1040,606,4160,10,31
+zn,zinc,1019,585,3920,10,25
+healthy,healthy,1018,590,3762,10,20
