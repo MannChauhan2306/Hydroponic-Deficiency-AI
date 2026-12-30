@@ -1,0 +1,13 @@
+crop,deficiency,source_images,regions
+batavia,unlabeled,24,24
+lettuce,fully_nourished,12,12
+lettuce,nitrogen,57,57
+lettuce,phosphorus,66,66
+lettuce,potassium,68,68
+pepper,healthy,10,20
+pepper,iron,10,31
+pepper,magnesium,10,27
+pepper,nitrogen,15,51
+pepper,phosphorus,10,24
+pepper,potassium,10,56
+pepper,zinc,10,25
